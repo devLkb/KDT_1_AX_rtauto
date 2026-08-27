@@ -1100,6 +1100,7 @@ MonoBehaviour:
   - {fileID: 5643453649591601736}
   useDeterministicSpawns: 0
   spawnSeed: 12345
+  endEpisodeOnSuccess: 1
   armDeltaDegPerDecision: 2
   gripDeltaPerDecision: 0.08
 --- !u!114 &5413526489447527344
